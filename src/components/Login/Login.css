@@ -1,0 +1,68 @@
+/* Page background */
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#43cea2,#185a9d);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Form container */
+form{
+    background:#ffffff;
+    padding:35px 40px;
+    border-radius:10px;
+    width:350px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Labels */
+label{
+    font-weight:600;
+    color:#333;
+}
+
+/* Input fields */
+input{
+    width:100%;
+    padding:10px;
+    margin-top:6px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    outline:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+/* Input focus effect */
+input:focus{
+    border-color:#185a9d;
+    box-shadow:0 0 5px rgba(24,90,157,0.5);
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    background:#185a9d;
+    color:white;
+    font-size:16px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Button hover */
+button:hover{
+    background:#0f3f6b;
+}
+
+/* Error message */
+p{
+    font-size:14px;
+    margin-bottom:10px;
+}
